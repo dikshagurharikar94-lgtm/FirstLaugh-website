@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Account — Shopping Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(#ffd6e9, #ffffff);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 380px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #ff4f92;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input:focus {
+            border-color: #ff4f92;
+            outline: none;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #ff4f92;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #ff2e7a;
+        }
+
+        .signin {
+            text-align: center;
+            margin-top: 14px;
+            font-size: 14px;
+        }
+
+        .signin a {
+            color: #ff4f92;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .signin a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Create Account</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Create password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Re-enter password" required>
+
+            <button class="btn" type="submit"><a href="home.html"><b>Create Account</b></a></button>
+        </form>
+
+        <div class="signin">
+            Already have an account? <a href="singin.html">Sign In</a>
+        </div>
+    </div>
+
+</body>
+</html>
+ 

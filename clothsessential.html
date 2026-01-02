@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Baby Essentials</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, lightyellow, pink);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color:lightcoral;
+            padding: 25px;
+            text-align: center;
+            color:white;
+            font-size: 35px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 40px;
+            color: #4d4d4d;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .product {
+            width: 230px;
+            background: white;
+            padding: 12px;
+            margin: 18px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .product:hover {
+            transform: scale(1.05);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+        }
+
+        p {
+            margin: 8px 0;
+            font-size: 17px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 20px;
+            color: #008069;
+        }
+
+        button {
+            background-color:lightseagreen;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        button:hover {
+            background-color: #d73b83;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer h2 {
+            margin-top: 0;
+            font-size: 28px;
+            color: white;
+        }
+
+        .footer p {
+            font-size: 16px;
+            margin: 5px 0;
+            color: white;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: white;
+            font-size: 22px;
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 20px;
+        }
+
+        .social-icons a:hover {
+            background: white;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+            color: white;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer h2 {
+            color: white;
+            margin-top: 0;
+            font-size: 28px;
+            background-color: #333;
+        }
+
+        footer p {
+            color: white;
+            font-size: 16px;
+            margin: 5px 0;
+            background-color: #333;
+        }
+        .social-icons{
+            background-color: #333;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: rgb(3, 3, 3);
+            font-size: 22px;
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 20px;
+            
+        }
+
+        .social-icons a:hover {
+            background: white;
+            color: #333;
+            transition: 0.3s;
+            background-color: #333;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+            background-color: #333;
+        }
+
+        .insta, .facebook, .twitter, .youtube{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+    </style>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>Baby Clothes Essentials</header>
+
+<h2>1. Onesies & Sleepsuits</h2>
+<div class="container">
+    <div class="product"><img src="download (1).jfif"><p>LITTLE BLOSSOM onesies</p><p class="price">₹299</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="p.jfif"><p>LITTLE LUSH onesies</p><p class="price">₹299</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="f.jfif"><p>BABYBLOOM onesies</p><p class="price">₹799</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="h.jfif"><p>BABY BLOSSOM onesies</p><p class="price">₹549</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="n.jfif"><p>COZY sleepsuit</p><p class="price">₹700</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="s.jfif"><p>BABIVA sleepsuit</p><p class="price">₹499</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="s2.jfif"><p>BABIVA sleepsuit</p><p class="price">₹549</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="b.jfif"><p>BABY BLOSSOM sleepsuit</p><p class="price">₹549</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>2. Socks</h2>
+<div class="container">
+    <div class="product"><img src="so.jfif"><p>PIKKO socks</p><p class="price">₹99</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="bl.jfif"><p>BLOOM socks</p><p class="price">₹249</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="c.jfif"><p>COZY</p><p class="price">₹399</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="fr.jfif"><p>FROZZY socks</p><p class="price">₹549</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="cf.jfif"><p>PIKAZO socks</p><p class="price">₹200</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>3. Caps</h2>
+<div class="container">
+    <div class="product"><img src="cap1.jfif"><p>CUTEEFY cap</p><p class="price">₹70</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="cap2.jfif"><p>KIDAZO cap</p><p class="price">₹59</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="cap3.jfif"><p>BABIVA cap</p><p class="price">₹99</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="cap4.jfif"><p>TINYLO cap</p><p class="price">₹110</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>4. Mittens</h2>
+<div class="container">
+    <div class="product"><img src="m1.jfif"><p>COZY mittens</p><p class="price">₹180</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="m2.jfif"><p>BABY BLOSSOM mittens</p><p class="price">₹30</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="m3.jfif"><p>CUTEEFY mittens</p><p class="price">₹89</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="m4.jfif"><p>DAZZY mittens</p><p class="price">₹99</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>5. Swaddle Cloth</h2>
+<div class="container">
+    <div class="product"><img src="s1.jfif"><p>COZY swaddle</p><p class="price">₹699</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="s3.jfif"><p>PIKAZO swaddle</p><p class="price">₹231</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="s4.jfif"><p>BABY BLOOM swaddle</p><p class="price">₹450</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="s5.jfif"><p>CUTEEFY swaddle</p><p class="price">₹200</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>6. Blanket</h2>
+<div class="container">
+    <div class="product"><img src="b2.jfif"><p>PIKAZO blanket</p><p class="price">₹200</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="b3.jfif"><p>BABIVA blanket</p><p class="price">₹459</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="b5.jfif"><p>DAZZY blanket</p><p class="price">₹199</p><button>Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+
+<footer>
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +91 9876543210</p>
+    <p>📧 Email: support@example.com</p>
+    <p>📍 Address: Mumbai, Maharashtra, India</p>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com/gurharikardiksha?igsh=MWJrbTduMmJ4dTZ1YQ==">
+            <img src="instagram.png" class="insta"/>
+        </a>
+        <a href="#">
+            <img src="facebook.png" class="facebook"/>
+        </a>
+        <a href="#">
+            <img src="twitter.png" class="twitter"/>
+        </a>
+        <a href="#">
+            <img src="youtube.png" class="youtube"/>
+        </a>
+    </div>
+
+
+
+</body>
+        
+</html>

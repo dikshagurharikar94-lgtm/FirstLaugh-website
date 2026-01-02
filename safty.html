@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Baby Essentials</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #ffe3c8, #ffd3ee);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color:lightcoral;
+            padding: 25px;
+            text-align: center;
+            color:white;
+            font-size: 35px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 40px;
+            color: #4d4d4d;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .product {
+            width: 230px;
+            background: white;
+            padding: 12px;
+            margin: 18px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .product:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+        }
+
+        p {
+            margin: 8px 0;
+            font-size: 17px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 20px;
+            color: #008069;
+        }
+
+        button {
+            background-color:lightseagreen;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #d73b83;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer h2 {
+            margin-top: 0;
+            font-size: 28px;
+            background-color: #333;
+            color: white;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin: 5px 0;
+            background-color: #333;
+            color: white;
+        }
+        .social-icons{
+            background-color: #333;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: rgb(3, 3, 3);
+            font-size: 22px;
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 20px;
+            
+        }
+
+        .social-icons a:hover {
+            background: white;
+            color: #333;
+            transition: 0.3s;
+            background-color: #333;
+        }
+        button {
+            background-color:lightseagreen;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+            background-color: #333;
+        }
+
+        .insta, .facebook, .twitter, .youtube{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+    </style>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>Baby Safety Essentials</header>
+
+<h2>1. Side Rails</h2>
+<div class="container">
+    <div class="product"><img src="a.jfif"><p>LITTLE BLOSSOM side rail</p><p class="price">₹299</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="b8.jfif"><p>LITTLE LUSH baby side rail</p><p class="price">₹299</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="c2.jfif"><p>BABYBEE adjustable side rai</p><p class="price">₹799</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="d.jfif"><p>BABY BLOSSOM bed side guard for baby</p><p class="price">₹549</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>2 . Corner Protectors</h2>
+<div class="container">
+    <div class="product"><img src="cor1.jfif"><p>PIKKO corner protector for sharp edges</p><p class="price">₹99</p><button onclick="addtocart()">Add to Cart<button class="buy" onclick="buynow()">Buy Now</button></button></div>
+    <div class="product"><img src="cor2.jfif"><p>BLOOM transparent corner protector</p><p class="price">₹249</p><button onclick="addtocart()">Add to Cart<button class="buy" onclick="buynow()">Buy Now</button></button></div>
+    <div class="product"><img src="cor3.jfif"><p>BABIVA corner protector</p><p class="price">₹399</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>3. Electric Socket Covers</h2>
+<div class="container">
+    <div class="product"><img src="e1.jfif"><p>BLOOM socket cover</p><p class="price">₹70</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="e2.jfif"><p>KIDAZO switch board cover</p><p class="price">₹59</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+</div>
+
+<h2>4. Cabinet Door Locks</h2>
+<div class="container">
+    <div class="product"><img src="z1.jfif"><p>LIFE ZEST cabinet door lock</p><p class="price">₹180</p><button onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    <div class="product"><img src="z2.jfif"><p>TINY cabinet door lock</p><p class="price">₹30</p><button onclick="addtocart()">Add to Cart</button></div>
+</div>
+
+<h2>5. Small Gate For Stairs</h2>
+<div class="container">
+    <div class="product"><img src="g1.jfif"><p>STARZ gate for stairs</p><p class="price">₹699</p><button onclick="addtocart()">Add to Cart</button></div>
+    <div class="product"><img src="g2.jfif"><p>PIKAZO baby safety gate</p><p class="price">₹231</p><button onclick="addtocart()">Add to Cart</button></div>
+</div>
+<footer>
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +91 9876543210</p>
+    <p>📧 Email: support@example.com</p>
+    <p>📍 Address: Mumbai, Maharashtra, India</p>
+
+    <div class="social-icons">
+        <a href="#">
+            <img src="instagram.png" class="insta"/>
+        </a>
+        <a href="#">
+            <img src="facebook.png" class="facebook"/>
+        </a>
+        <a href="#">
+            <img src="twitter.png" class="twitter"/>
+        </a>
+        <a href="#">
+            <img src="youtube.png" class="youtube"/>
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Your Website. All Rights Reserved.
+    </div>
+    
+</body>
+</html>

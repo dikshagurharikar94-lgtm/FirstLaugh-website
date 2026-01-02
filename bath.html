@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Baby Essentials</title>
+    <style>
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background: #f3e8ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #4b006e;
+            padding: 20px;
+            font-size: 42px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+            color: #5c0a77;
+            font-size: 28px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 20px 50px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.15);
+            transition: 0.3s ease;
+        }
+
+        .product:hover {
+            transform: translateY(-6px);
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.25);
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #056550;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        button {
+            border: none;
+            padding: 9px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .cart {
+            background-color: #7700c7;
+            color: white;
+        }
+
+        .cart:hover {
+            background-color: #a05be4;
+        }
+
+        .buy {
+            background-color: #ff3261;
+            color: white;
+        }
+
+        .buy:hover {
+            background-color: #cc003d;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer h2 {
+            margin-top: 0;
+            font-size: 28px;
+            background-color: #333;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin: 5px 0;
+            background-color: #333;
+        }
+        .social-icons{
+            background-color: #333;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: rgb(3, 3, 3);
+            font-size: 22px;
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 20px;
+            
+        }
+
+        .social-icons a:hover {
+            background: white;
+            color: #333;
+            transition: 0.3s;
+            background-color: #333;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+            background-color: #333;
+        }
+
+        .insta, .facebook, .twitter, .youtube{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+    </style>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1> bumbell bee essencials </h1>
+
+<h2>🛀1. Bathtub🛀</h2>
+<div class="container">
+    <div class="product">
+        <img src="bath1.jfif">
+        <p>LITTLE BLOSSOM Bathtub</p>
+        <p class="price">₹999</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="bath2.jfif">
+        <p>LITTLE LUSH Baby Bathtub</p>
+        <p class="price">₹850</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="bath3.jfif">
+        <p>BABYBEE Bathtub</p>
+        <p class="price">₹1200</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>🧼2. Baby bodywash🧼 </h2>
+<div class="container">
+    <div class="product">
+        <img src="soap1.jfif">
+        <p>Chicco Baby Soap</p>
+        <p class="price">₹99</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="soap2.jfif">
+        <p>NEOBAR Soap</p>
+        <p class="price">₹110</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="soap3.jfif">
+        <p>Softsens Baby Milk Bar</p>
+        <p class="price">₹90</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>🧴3. Baby Shampoo🧴</h2>
+<div class="container">
+    <div class="product">
+        <img src="sh1.jfif">
+        <p>AVEENO Baby Shampoo</p>
+        <p class="price">₹239</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="sh2.jfif">
+        <p>JOHNSON'S Baby Shampoo</p>
+        <p class="price">₹125</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="sh3.jfif">
+        <p>JOHNSON'S Baby Shampoo</p>
+        <p class="price">₹125</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>🧴4. Baby Oil🧴</h2>
+<div class="container">
+    <div class="product">
+        <img src="o1.jfif">
+        <p>NAT HAT Olive Baby Oil</p>
+        <p class="price">₹180</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="o2.jfif">
+        <p>JOHNSON'S Baby Oil</p>
+        <p class="price">₹174</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="o3.jfif">
+        <p>SUAVE Baby Oil</p>
+        <p class="price">₹145</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>🧴5. Baby Lotion🧴</h2>
+<div class="container">
+    <div class="product">
+        <img src="l1.jfif">
+        <p>HIMALAYA Baby Lotion</p>
+        <p class="price">₹259</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="l2.jfif">
+        <p>AVEENO Baby Lotion</p>
+        <p class="price">₹135</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="l3.jfif">
+        <p>MOTHER SPARSH Baby Lotion</p>
+        <p class="price">₹215</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>𓏊6. Baby Powder𓏊</h2>
+<div class="container"> 
+    <div class="product">
+        <img src="p1.jfif">
+        <p>HIMALAYA Baby Powder</p>
+        <p class="price">₹89</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="p2.jfif">
+        <p>CHICCO Baby Powder</p>
+        <p class="price">₹95</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="p3.jfif">
+        <p>JOHNSON'S Baby Powder</p>
+        <p class="price">₹75</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>⬜7. Baby Towel⬜</h2>
+<div class="container">
+    <div class="product">
+        <img src="tq.jfif">
+        <p>BABY BLOSSOM Baby Towel</p>
+        <p class="price">₹99</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="tq1.jfif">
+        <p>CUTEEFY Baby Towel</p>
+        <p class="price">₹115</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="tq2.jfif">
+        <p>KIDAZO Baby Towel</p>
+        <p class="price">₹120</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+<h2>8. Diaper Rash Cream</h2>
+<div class="container">
+    <div class="product">
+        <img src="cr1.jfif">
+        <p>PATANJALI Diaper Rash Cream</p>
+        <p class="price">₹180</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="him.jfif">
+        <p>HIMALAYA Diaper Rash Cream</p>
+        <p class="price">₹150</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+
+    <div class="product">
+        <img src="eq.jfif">
+        <p>EQUALS TWO Diaper Rash Cream</p>
+        <p class="price">₹120</p>
+        <div class="buttons"><button class="cart" onclick="addtocart()">Add to Cart</button><button class="buy" onclick="buynow()">Buy Now</button></div>
+    </div>
+</div>
+
+    <footer>
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +91 9876543210</p>
+    <p>📧 Email: support@example.com</p>
+    <p>📍 Address: Mumbai, Maharashtra, India</p>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com/gurharikardiksha?igsh=MWJrbTduMmJ4dTZ1YQ==">
+            <img src="instagram.png" class="insta"/>
+        </a>
+        <a href="#">
+            <img src="facebook.png" class="facebook"/>
+        </a>
+        <a href="#">
+            <img src="twitter.png" class="twitter"/>
+        </a>
+        <a href="#">
+            <img src="youtube.png" class="youtube"/>
+        </a>
+    </div>
+
+
+</body>
+</html>

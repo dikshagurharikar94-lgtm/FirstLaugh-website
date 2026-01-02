@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="boys.css">
+</head>
+<style>
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        button {
+            background-color:lightseagreen;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        footer h2 {
+            margin-top: 0;
+            font-size: 28px;
+            background-color: #333;
+        }
+
+        footer p {
+            font-size: 16px;
+            margin: 5px 0;
+            background-color: #333;
+        }
+        .social-icons{
+            background-color: #333;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: rgb(3, 3, 3);
+            font-size: 22px;
+            border: 1px solid white;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            line-height: 20px;
+            
+        }
+
+        .social-icons a:hover {
+            background: white;
+            color: #333;
+            transition: 0.3s;
+            background-color: #333;
+        }
+
+        .footer-bottom {
+            margin-top: 20px;
+            font-size: 14px;
+            opacity: 0.7;
+            background-color: #333;
+        }
+
+        .insta, .facebook, .twitter, .youtube{
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+        .buy {
+            background-color: #ff3261;
+            color: white;
+        }
+</style>
+<script src="script.js"></script>
+<body>
+
+    <h1>BOYS CLOTHS</h1>
+    <section class="products">
+        <div class="product">
+            <img src="b1.jfif" alt="Toy 1">
+            <h3>Cloths set</h3>
+            <p>₹776</p>
+            <button onclick="addtocart()">add to cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+
+        </div>
+        <div class="product">
+            <img src="wb2.jfif" alt="Toy 2">
+            <h3>Winter set</h3>
+            <p>₹1091.22</p>
+            <button onclick="addtocart()">add to cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="nbbgs.jfif" alt="Toy 3">
+            <h3>New Born Baby Gift</h3>
+            <p>₹2999</p>
+            <button onclick="addtocart()">add to cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+    
+        <div class="product">
+            <img src="tr.jfif" alt="Toy 4">
+            <h3>Trading cloths</h3>
+            <p>₹987.02</p>
+            <button onclick="addtocart()">Add to Cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="summer.jfif" alt="Toy 4">
+            <h3>Summer Outfits </h3>
+            <p>₹599.67</p>
+            <button onclick="addtocart()">Add to Cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="Unisex.jfif" alt="Toy 4">
+            <h3>Unisex Cloths</h3>
+            <p>₹800.76</p>
+            <button onclick="addtocart()">Add to Cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="firstday.jfif" alt="Toy 4">
+            <h3>First Day cloths</h3>
+            <p>₹700</p>
+            <button onclick="addtocart()">Add to Cart</button>
+            <button class="buy" onclick="buynow()">Buy Now</button>
+        </div>
+    </section>
+    <footer>
+    <h2>Contact Us</h2>
+    <p>📞 Phone: +91 9876543210</p>
+    <p>📧 Email: support@example.com</p>
+    <p>📍 Address: Mumbai, Maharashtra, India</p>
+
+    <div class="social-icons">
+        <a href="#">
+            <img src="instagram.png" class="insta"/>
+        </a>
+        <a href="#">
+            <img src="facebook.png" class="facebook"/>
+        </a>
+        <a href="#">
+            <img src="twitter.png" class="twitter"/>
+        </a>
+        <a href="#">
+            <img src="youtube.png" class="youtube"/>
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Your Website. All Rights Reserved.
+    </div>
+</footer>
+</body>
+</html>
